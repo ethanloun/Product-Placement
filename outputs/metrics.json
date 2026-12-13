@@ -1,0 +1,43 @@
+{
+  "model": {
+    "macro_f1": 0.9304634225915261,
+    "balanced_accuracy": 0.9306113272450354
+  },
+  "logistic_baseline": {
+    "macro_f1": 0.8014492854129833,
+    "balanced_accuracy": 0.8006347923562128
+  },
+  "validation_macro_f1": 0.9321174449613122,
+  "tuned_settings": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "alpha": 0.001,
+    "learning_rate_init": 0.0005,
+    "batch_size": 128
+  },
+  "class_cutoffs_from_training_data": [
+    80.0,
+    119.0
+  ],
+  "rows": {
+    "train": 52200,
+    "validation": 11200,
+    "test": 11200
+  },
+  "date_ranges": {
+    "train": [
+      "2022-01-15",
+      "2023-06-20"
+    ],
+    "validation": [
+      "2023-06-21",
+      "2023-10-10"
+    ],
+    "test": [
+      "2023-10-11",
+      "2024-01-30"
+    ]
+  }
+}
